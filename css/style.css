@@ -1,0 +1,84 @@
+/* all common css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+ul,ol{
+    list-style-type: none;
+}
+a,a:hover{
+    text-decoration: none;
+}
+/* all common css end */
+
+
+/* header section style start */
+#headerPart{
+    background: #FFFFFF;
+    padding: 17px;
+}
+
+.nav-item a{
+    color: #000000;
+    font-weight: 600;
+    font-size: 14px;
+}
+.navbarLeft{
+    display: flex;
+}
+.navbarLeft h6{
+    width: 180px;
+    height: 14px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.navbarLeft h6 i{
+    padding-right: 9px;
+}
+.headerBtn a{
+    padding: 10px 29px;
+    color: #000000;
+    border: 1px solid #000000;
+    border-radius: 55px;
+}
+.headerBtn a i{
+    padding-left: 9px;
+}
+
+/* header section style end */
+/* banner section style start */
+#bannerPart{
+    background: url('/images/frame.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 900px;
+}
+.headerBtn a{
+    padding: 27px 60px;
+    border: 1px solid #E9E9E9;
+    color: #6C757D;
+}
+/* banner section style end */
+/* header section style start */
+
+/* header section style end */
+/* header section style start */
+
+/* header section style end */
+/* header section style start */
+
+/* header section style end */
+/* header section style start */
+
+/* header section style end */
+/* header section style start */
+
+/* header section style end */
